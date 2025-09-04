@@ -1,0 +1,38 @@
+# .gitignore for Django
+
+### Python ###
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+*.egg
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+### log files ###
+logs/
+accounts.log
+### Environment Variables ###
+.env
+
+### IDE & Editor Files ###
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+### Coverage & Testing ###
+.coverage
+htmlcov/
+.pytest_cache/
+test-results.xml
