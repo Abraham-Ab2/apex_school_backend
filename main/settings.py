@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'permissions',
     'churches.apps.ChurchesConfig',
     'members.apps.MembersConfig',
+    'schools.apps.SchoolsConfig',
 ]
 
 MIDDLEWARE = [

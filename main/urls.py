@@ -32,6 +32,7 @@ urlpatterns = [
     path('api/accounts/', include('accounts.urls')),
     path('api/permissions/', include('permissions.urls')),
     path('api/churches/', include('churches.urls')),
+    path('api/schools/', include('schools.urls')),
     path('api/members/', include('members.urls')),
     # SSE realtime endpoint (replaces websocket for permissions/invalidation)
     path('api/realtime/permissions/<int:user_id>/stream/', permissions_event_stream, name='permissions-sse'),
