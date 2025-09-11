@@ -141,3 +141,9 @@ def school_choices(request):
 	ser = SchoolChoiceSerializer(qs, many=True)
 	return Response(ser.data)
 
+
+# Re-export academic years/terms/holidays from split modules for URL imports
+from .views_academic_years import AcademicYearListCreateView, AcademicYearDetailView, academic_year_choices  # noqa: E402
+from .views_terms import TermListCreateView, TermDetailView, term_choices  # noqa: E402
+from .views_holidays import HolidayListCreateView, HolidayDetailView, holiday_choices  # noqa: E402
+
